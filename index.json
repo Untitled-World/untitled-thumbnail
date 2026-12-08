@@ -3,18 +3,19 @@
   "name": "untitled-thumbnail",
   "kind": "thumbnail",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-28T07:56:19.317905+00:00",
+  "updatedAt": "2026-12-08T04:14:46.909544+09:00",
   "bundleCount": 72,
   "fileCount": 18602,
   "totalBytes": 424472434,
   "files": [
     {
-      "path": "ad_reward/ad_reward_0002.png",
+      "path": "ad_reward/ad_reward_0002-2.png",
       "bundleName": "thumbnail/ad_reward",
       "sha256": "6e6c239b42ab37455a8c688f42c2d272114385289862b1d4b6311c3c251ba49e",
       "size": 54359,
       "width": 376,
-      "height": 208
+      "height": 208,
+      "sourceName": "ad_reward_0002"
     },
     {
       "path": "ad_reward/ad_reward_0004.png",
@@ -57,28 +58,31 @@
       "height": 204
     },
     {
-      "path": "ad_reward/ad_reward_event_badge_pure.png",
+      "path": "ad_reward/ad_reward_event_badge_pure-2.png",
       "bundleName": "thumbnail/ad_reward",
       "sha256": "8d1c5b48fff81a71473fedfaa9c7ef3843781f85aa2b4d3cf4b055f7b091da21",
       "size": 38244,
       "width": 176,
-      "height": 204
+      "height": 204,
+      "sourceName": "ad_reward_event_badge_pure"
     },
     {
-      "path": "ad_reward/ad_reward_event_badge_cute.png",
+      "path": "ad_reward/ad_reward_event_badge_cute-2.png",
       "bundleName": "thumbnail/ad_reward",
       "sha256": "d7fc833a5cf2ca9df15a90bd52dc25388c802d8a8d901ac935fae3a0e93eca61",
       "size": 37924,
       "width": 176,
-      "height": 204
+      "height": 204,
+      "sourceName": "ad_reward_event_badge_cute"
     },
     {
-      "path": "ad_reward/ad_reward_live_bonus.png",
+      "path": "ad_reward/ad_reward_live_bonus-2.png",
       "bundleName": "thumbnail/ad_reward",
       "sha256": "0ab17ff6014dd949cd084911f6f366f005ee16c57b4476d35cce41396597c51f",
       "size": 22701,
       "width": 142,
-      "height": 173
+      "height": 173,
+      "sourceName": "ad_reward_live_bonus"
     },
     {
       "path": "ad_reward/ad_reward_event_badge_happy.png",
@@ -89,28 +93,31 @@
       "height": 236
     },
     {
-      "path": "ad_reward/ad_reward_event_badge_cute-2.png",
+      "path": "ad_reward/ad_reward_event_badge_cute.png",
       "bundleName": "thumbnail/ad_reward",
       "sha256": "db73d3b288031d23ffc89d5826a5bea0c1fff093d6454d1ae56ffc446c8994e2",
       "size": 40632,
       "width": 460,
-      "height": 236
+      "height": 236,
+      "sourceName": "ad_reward_event_badge_cute-2"
     },
     {
-      "path": "ad_reward/ad_reward_event_badge_pure-2.png",
+      "path": "ad_reward/ad_reward_event_badge_pure.png",
       "bundleName": "thumbnail/ad_reward",
       "sha256": "27500c469f9c21ead71a668ae3ab0a5ada0e810bb1eed3a1dcb75429ae19f355",
       "size": 40992,
       "width": 460,
-      "height": 236
+      "height": 236,
+      "sourceName": "ad_reward_event_badge_pure-2"
     },
     {
-      "path": "ad_reward/ad_reward_0001.png",
+      "path": "ad_reward/ad_reward_0001-2.png",
       "bundleName": "thumbnail/ad_reward",
       "sha256": "9d72c8df31e60d99ffb620ea929c78dc18daf17c0b76bccd833f627124282df6",
       "size": 26375,
       "width": 186,
-      "height": 191
+      "height": 191,
+      "sourceName": "ad_reward_0001"
     },
     {
       "path": "ad_reward/ad_reward_event_badge_happy-2.png",
@@ -121,28 +128,31 @@
       "height": 204
     },
     {
-      "path": "ad_reward/ad_reward_0002-2.png",
+      "path": "ad_reward/ad_reward_0002.png",
       "bundleName": "thumbnail/ad_reward",
       "sha256": "6e9a0f55541131209647485001db48ed0f0e84a1cbf6aab5e48f40a8032143f3",
       "size": 56021,
       "width": 460,
-      "height": 236
+      "height": 236,
+      "sourceName": "ad_reward_0002-2"
     },
     {
-      "path": "ad_reward/ad_reward_0001-2.png",
+      "path": "ad_reward/ad_reward_0001.png",
       "bundleName": "thumbnail/ad_reward",
       "sha256": "c40672240dd6a53e9cd3ea98d82ed0d78e2d98b997ab9a3e8f69029c9e249a36",
       "size": 29172,
       "width": 460,
-      "height": 236
+      "height": 236,
+      "sourceName": "ad_reward_0001-2"
     },
     {
-      "path": "ad_reward/ad_reward_live_bonus-2.png",
+      "path": "ad_reward/ad_reward_live_bonus.png",
       "bundleName": "thumbnail/ad_reward",
       "sha256": "a775f96c8d5b3b75ad90f29a2b5c940e94b6781880fbe4d881c2381c3fe8bc3c",
       "size": 25707,
       "width": 460,
-      "height": 236
+      "height": 236,
+      "sourceName": "ad_reward_live_bonus-2"
     },
     {
       "path": "ad_reward/ad_reward_event_badge_mysterious-2.png",
@@ -35209,20 +35219,22 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_airi/icon_eventBadge_4.png",
+      "path": "common_event/badge_airi/icon_eventBadge_4-2.png",
       "bundleName": "thumbnail/common_event/badge_airi",
       "sha256": "2b6fc5610b4633b623742424ee12f57610b2f8e1c03b5e5d4bb71b27144527e7",
       "size": 21297,
       "width": 148,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4"
     },
     {
-      "path": "common_event/badge_airi/icon_eventBadge_4-2.png",
+      "path": "common_event/badge_airi/icon_eventBadge_4.png",
       "bundleName": "thumbnail/common_event/badge_airi",
       "sha256": "28aa267a2ae220e09a1f94036382117236f4cbc38b177df76a74e869f61b5770",
       "size": 21392,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4-2"
     },
     {
       "path": "common_event/badge_airi/icon_eventBadge_3-2.png",
@@ -35233,20 +35245,22 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_airi/icon_eventBadge_1.png",
+      "path": "common_event/badge_airi/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_airi",
       "sha256": "07b3fb256c1c62501aed890a5fc77c0fe9fac4b207ec5069255c319cb7504f9d",
       "size": 6960,
       "width": 70,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
     },
     {
-      "path": "common_event/badge_airi/icon_eventBadge_1-2.png",
+      "path": "common_event/badge_airi/icon_eventBadge_1.png",
       "bundleName": "thumbnail/common_event/badge_airi",
       "sha256": "b53c534bceaefa61f76b617d717e92eb84b8774d2da274776b99f03a05c42047",
       "size": 6941,
       "width": 80,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
       "path": "common_event/badge_airi/icon_eventBadge_2-2.png",
@@ -35257,36 +35271,40 @@
       "height": 48
     },
     {
-      "path": "common_event/badge_akito/icon_eventBadge_4.png",
+      "path": "common_event/badge_akito/icon_eventBadge_4-2.png",
       "bundleName": "thumbnail/common_event/badge_akito",
       "sha256": "aaad04e254749bda3d6f7946fec3b835a3dc4ec414f9fd326c62e8839292503b",
       "size": 24443,
       "width": 148,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4"
     },
     {
-      "path": "common_event/badge_akito/icon_eventBadge_4-2.png",
+      "path": "common_event/badge_akito/icon_eventBadge_4.png",
       "bundleName": "thumbnail/common_event/badge_akito",
       "sha256": "fb77e32cae607fa508a2e580499abcfb8f647748d0f4fa2940c367823b7efc41",
       "size": 24486,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4-2"
     },
     {
-      "path": "common_event/badge_akito/icon_eventBadge_1.png",
+      "path": "common_event/badge_akito/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_akito",
       "sha256": "626e08964fbc7e5f5681bfcc9e71bef5efb98c345cfabafd5e915b9755ae1b79",
       "size": 7587,
       "width": 70,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
     },
     {
-      "path": "common_event/badge_akito/icon_eventBadge_2.png",
+      "path": "common_event/badge_akito/icon_eventBadge_2-2.png",
       "bundleName": "thumbnail/common_event/badge_akito",
       "sha256": "6cf57611023daf4d66f7856f210df16d8322779a2349aa1e0403cee38b1895b5",
       "size": 3576,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2"
     },
     {
       "path": "common_event/badge_akito/icon_eventBadge_3.png",
@@ -35297,20 +35315,22 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_akito/icon_eventBadge_2-2.png",
+      "path": "common_event/badge_akito/icon_eventBadge_2.png",
       "bundleName": "thumbnail/common_event/badge_akito",
       "sha256": "0d8c7f95667a1460eb07f22a5f0db4c4cef9deba30e655c5fe955ebef49d579e",
       "size": 3503,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2-2"
     },
     {
-      "path": "common_event/badge_akito/icon_eventBadge_1-2.png",
+      "path": "common_event/badge_akito/icon_eventBadge_1.png",
       "bundleName": "thumbnail/common_event/badge_akito",
       "sha256": "3a2ae1ee87d5c32812aa7eadb0462b3fffd3d96e14362dd4cdc34f61f0b99d0d",
       "size": 7493,
       "width": 80,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
       "path": "common_event/badge_akito/icon_eventBadge_3-2.png",
@@ -35321,20 +35341,22 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_all/icon_eventBadge_1.png",
+      "path": "common_event/badge_all/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_all",
       "sha256": "6f59974986e6992bf04f321ae1c0690564f633b9023852ec2508e9828c97bdf1",
       "size": 8866,
       "width": 71,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
     },
     {
-      "path": "common_event/badge_all/icon_eventBadge_1-2.png",
+      "path": "common_event/badge_all/icon_eventBadge_1.png",
       "bundleName": "thumbnail/common_event/badge_all",
       "sha256": "a508396ab8212366a5605a65aa48b7ac3fbc858662e5612d15be96d0005d1072",
       "size": 8840,
       "width": 80,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
       "path": "common_event/badge_all/icon_eventBadge_4.png",
@@ -35345,12 +35367,13 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_all/icon_eventBadge_3.png",
+      "path": "common_event/badge_all/icon_eventBadge_3-2.png",
       "bundleName": "thumbnail/common_event/badge_all",
       "sha256": "f91aca2133935c6c48cc8d8401e749e57ebda91e89fc1c9f93826f488623cd89",
       "size": 19554,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3"
     },
     {
       "path": "common_event/badge_all/icon_eventBadge_2.png",
@@ -35361,12 +35384,13 @@
       "height": 48
     },
     {
-      "path": "common_event/badge_all/icon_eventBadge_3-2.png",
+      "path": "common_event/badge_all/icon_eventBadge_3.png",
       "bundleName": "thumbnail/common_event/badge_all",
       "sha256": "e8a5291a3ee621861035986c10cc41ac4621f5387b1176c539bb11429e3a3227",
       "size": 19538,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3-2"
     },
     {
       "path": "common_event/badge_all/icon_eventBadge_2-2.png",
@@ -35409,12 +35433,13 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_an/icon_eventBadge_2.png",
+      "path": "common_event/badge_an/icon_eventBadge_2-2.png",
       "bundleName": "thumbnail/common_event/badge_an",
       "sha256": "01ea357844fc8e4dbb5e005ff885a6f36a0ee0b967188ec962dc4cc587077488",
       "size": 3648,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2"
     },
     {
       "path": "common_event/badge_an/icon_eventBadge_3-2.png",
@@ -35425,12 +35450,13 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_an/icon_eventBadge_2-2.png",
+      "path": "common_event/badge_an/icon_eventBadge_2.png",
       "bundleName": "thumbnail/common_event/badge_an",
       "sha256": "074b8cec36daa37cf9c8513a106014f7177acff91e6a03f1bd350cfb67d33ba0",
       "size": 3574,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2-2"
     },
     {
       "path": "common_event/badge_an/icon_eventBadge_4-2.png",
@@ -35449,20 +35475,22 @@
       "height": 72
     },
     {
-      "path": "common_event/badge_cool/icon_eventBadge_1.png",
+      "path": "common_event/badge_cool/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_cool",
       "sha256": "f4cccd412b0c390541d613f8ed0fb6b6a3949afaf2b3bcc613f854d2b420b95c",
       "size": 7092,
       "width": 70,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
     },
     {
-      "path": "common_event/badge_cool/icon_eventBadge_1-2.png",
+      "path": "common_event/badge_cool/icon_eventBadge_1.png",
       "bundleName": "thumbnail/common_event/badge_cool",
       "sha256": "8fdbfff1ee48e91583074c7e7299ef397ead4c673a77b7ebbcab9aacd01cc818",
       "size": 6997,
       "width": 80,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
       "path": "common_event/badge_cool/icon_eventBadge_2.png",
@@ -35481,36 +35509,40 @@
       "height": 50
     },
     {
-      "path": "common_event/badge_cool/icon_eventBadge_4.png",
+      "path": "common_event/badge_cool/icon_eventBadge_4-2.png",
       "bundleName": "thumbnail/common_event/badge_cool",
       "sha256": "706b9117d1a06fe9e015de06024c248b003f55f37c565f0ecb47919923fc07f6",
       "size": 27261,
       "width": 148,
-      "height": 151
-    },
-    {
-      "path": "common_event/badge_cool/icon_eventBadge_3.png",
-      "bundleName": "thumbnail/common_event/badge_cool",
-      "sha256": "b6d655b74a2b004294c0b7969cdb5f0d8ab1330e938960f476a3909de40ab919",
-      "size": 15251,
-      "width": 152,
-      "height": 152
+      "height": 151,
+      "sourceName": "icon_eventBadge_4"
     },
     {
       "path": "common_event/badge_cool/icon_eventBadge_3-2.png",
       "bundleName": "thumbnail/common_event/badge_cool",
+      "sha256": "b6d655b74a2b004294c0b7969cdb5f0d8ab1330e938960f476a3909de40ab919",
+      "size": 15251,
+      "width": 152,
+      "height": 152,
+      "sourceName": "icon_eventBadge_3"
+    },
+    {
+      "path": "common_event/badge_cool/icon_eventBadge_3.png",
+      "bundleName": "thumbnail/common_event/badge_cool",
       "sha256": "3afd9a2fc81c78a446bf3fbdfa417cd55c3c738ca460bee94e5b1e56b26e50e3",
       "size": 15235,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3-2"
     },
     {
-      "path": "common_event/badge_cool/icon_eventBadge_4-2.png",
+      "path": "common_event/badge_cool/icon_eventBadge_4.png",
       "bundleName": "thumbnail/common_event/badge_cool",
       "sha256": "db953b806184e4fc1bb2575ea46b71b37651cb2e21c6f0d402bd06617302aeb3",
       "size": 27340,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4-2"
     },
     {
       "path": "common_event/badge_cute/icon_eventBadge_4.png",
@@ -35537,12 +35569,13 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_cute/icon_eventBadge_1.png",
+      "path": "common_event/badge_cute/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_cute",
       "sha256": "2daeb4d03a9882d1f417eaf68defc08530a04941e0c08c72bcb8ae3742636ca2",
       "size": 7247,
       "width": 70,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
     },
     {
       "path": "common_event/badge_cute/icon_eventBadge_2.png",
@@ -35569,12 +35602,13 @@
       "height": 50
     },
     {
-      "path": "common_event/badge_cute/icon_eventBadge_1-2.png",
+      "path": "common_event/badge_cute/icon_eventBadge_1.png",
       "bundleName": "thumbnail/common_event/badge_cute",
       "sha256": "8554f799bccaf10ce90fe69b77ba2e3c18537704d451ea324868037e4540ed30",
       "size": 7184,
       "width": 80,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
       "path": "common_event/badge_emu/icon_eventBadge_3.png",
@@ -35585,52 +35619,58 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_emu/icon_eventBadge_1.png",
+      "path": "common_event/badge_emu/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_emu",
       "sha256": "038b5feebd5f4d3549215336e110dc6481038e9aa75fd1e1e3b58fe58b2aaa75",
       "size": 7066,
       "width": 70,
-      "height": 72
-    },
-    {
-      "path": "common_event/badge_emu/icon_eventBadge_4.png",
-      "bundleName": "thumbnail/common_event/badge_emu",
-      "sha256": "7e447b0935538b856301668696b013de327258582e0c9c4500d4a25e129f2798",
-      "size": 22517,
-      "width": 148,
-      "height": 152
-    },
-    {
-      "path": "common_event/badge_emu/icon_eventBadge_2.png",
-      "bundleName": "thumbnail/common_event/badge_emu",
-      "sha256": "a544bf38b702d6d5b6b6f9438d69477cc7af4441e45ab39fcffea55b4ec666d3",
-      "size": 3506,
-      "width": 44,
-      "height": 48
-    },
-    {
-      "path": "common_event/badge_emu/icon_eventBadge_1-2.png",
-      "bundleName": "thumbnail/common_event/badge_emu",
-      "sha256": "9731e8a084a8b3bd707e8c67f85020f0e7f06719e3bc752368830d0e6072625e",
-      "size": 6991,
-      "width": 80,
-      "height": 72
-    },
-    {
-      "path": "common_event/badge_emu/icon_eventBadge_2-2.png",
-      "bundleName": "thumbnail/common_event/badge_emu",
-      "sha256": "62b8d53257be2f7be3619c83931df9e1c107a28048ee2af6ed10ad52c371a793",
-      "size": 3450,
-      "width": 44,
-      "height": 48
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
     },
     {
       "path": "common_event/badge_emu/icon_eventBadge_4-2.png",
       "bundleName": "thumbnail/common_event/badge_emu",
+      "sha256": "7e447b0935538b856301668696b013de327258582e0c9c4500d4a25e129f2798",
+      "size": 22517,
+      "width": 148,
+      "height": 152,
+      "sourceName": "icon_eventBadge_4"
+    },
+    {
+      "path": "common_event/badge_emu/icon_eventBadge_2-2.png",
+      "bundleName": "thumbnail/common_event/badge_emu",
+      "sha256": "a544bf38b702d6d5b6b6f9438d69477cc7af4441e45ab39fcffea55b4ec666d3",
+      "size": 3506,
+      "width": 44,
+      "height": 48,
+      "sourceName": "icon_eventBadge_2"
+    },
+    {
+      "path": "common_event/badge_emu/icon_eventBadge_1.png",
+      "bundleName": "thumbnail/common_event/badge_emu",
+      "sha256": "9731e8a084a8b3bd707e8c67f85020f0e7f06719e3bc752368830d0e6072625e",
+      "size": 6991,
+      "width": 80,
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
+    },
+    {
+      "path": "common_event/badge_emu/icon_eventBadge_2.png",
+      "bundleName": "thumbnail/common_event/badge_emu",
+      "sha256": "62b8d53257be2f7be3619c83931df9e1c107a28048ee2af6ed10ad52c371a793",
+      "size": 3450,
+      "width": 44,
+      "height": 48,
+      "sourceName": "icon_eventBadge_2-2"
+    },
+    {
+      "path": "common_event/badge_emu/icon_eventBadge_4.png",
+      "bundleName": "thumbnail/common_event/badge_emu",
       "sha256": "d94762449ffe0666066d656e9275c6cea7597b558b93432121d90ca55d3b2c8e",
       "size": 22528,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4-2"
     },
     {
       "path": "common_event/badge_emu/icon_eventBadge_3-2.png",
@@ -35673,12 +35713,13 @@
       "height": 48
     },
     {
-      "path": "common_event/badge_ena/icon_eventBadge_1.png",
+      "path": "common_event/badge_ena/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_ena",
       "sha256": "01cad97a2a00706d91638e24bc49634643fc22feff11fb4bab321e6deb42607c",
       "size": 7421,
       "width": 70,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
     },
     {
       "path": "common_event/badge_ena/icon_eventBadge_3-2.png",
@@ -35697,84 +35738,94 @@
       "height": 48
     },
     {
-      "path": "common_event/badge_ena/icon_eventBadge_1-2.png",
+      "path": "common_event/badge_ena/icon_eventBadge_1.png",
       "bundleName": "thumbnail/common_event/badge_ena",
       "sha256": "ea5bcb002dd86e9e09b5ace15cbc4332cea4f7be8261b078a737d024b03bb31b",
       "size": 7350,
       "width": 80,
-      "height": 72
-    },
-    {
-      "path": "common_event/badge_happy/icon_eventBadge_2.png",
-      "bundleName": "thumbnail/common_event/badge_happy",
-      "sha256": "aa0f3080b672745e3ea245e87374f21d95e67d12cad169b0e34615e16da54900",
-      "size": 3968,
-      "width": 50,
-      "height": 50
-    },
-    {
-      "path": "common_event/badge_happy/icon_eventBadge_1.png",
-      "bundleName": "thumbnail/common_event/badge_happy",
-      "sha256": "5dc3e73bbd6ca3a28453d9d5a348bcaa0e7e5679c833412756d04e9a60b75e30",
-      "size": 6891,
-      "width": 70,
-      "height": 72
-    },
-    {
-      "path": "common_event/badge_happy/icon_eventBadge_1-2.png",
-      "bundleName": "thumbnail/common_event/badge_happy",
-      "sha256": "af59ce79cb98c5a8abfa5c2cbe5394676d0c13dc9d144756f952988261c8b125",
-      "size": 6820,
-      "width": 80,
-      "height": 72
-    },
-    {
-      "path": "common_event/badge_happy/icon_eventBadge_3.png",
-      "bundleName": "thumbnail/common_event/badge_happy",
-      "sha256": "8ee5e2225ff0d372095ad119fe5c609a933c3e25dce2829cf5aaf4c9b90dd836",
-      "size": 15152,
-      "width": 152,
-      "height": 152
-    },
-    {
-      "path": "common_event/badge_happy/icon_eventBadge_4.png",
-      "bundleName": "thumbnail/common_event/badge_happy",
-      "sha256": "a77686ee1993c98e8e4d7c3bb2734b91a60d746d330829c9ba65e284177d566e",
-      "size": 25646,
-      "width": 148,
-      "height": 152
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
       "path": "common_event/badge_happy/icon_eventBadge_2-2.png",
       "bundleName": "thumbnail/common_event/badge_happy",
-      "sha256": "36a5f2f3482841e01ae9d9d47f3445e876152d0d3661faf5f407fcf1771c4fef",
-      "size": 3899,
+      "sha256": "aa0f3080b672745e3ea245e87374f21d95e67d12cad169b0e34615e16da54900",
+      "size": 3968,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_eventBadge_2"
+    },
+    {
+      "path": "common_event/badge_happy/icon_eventBadge_1-2.png",
+      "bundleName": "thumbnail/common_event/badge_happy",
+      "sha256": "5dc3e73bbd6ca3a28453d9d5a348bcaa0e7e5679c833412756d04e9a60b75e30",
+      "size": 6891,
+      "width": 70,
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
+    },
+    {
+      "path": "common_event/badge_happy/icon_eventBadge_1.png",
+      "bundleName": "thumbnail/common_event/badge_happy",
+      "sha256": "af59ce79cb98c5a8abfa5c2cbe5394676d0c13dc9d144756f952988261c8b125",
+      "size": 6820,
+      "width": 80,
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
       "path": "common_event/badge_happy/icon_eventBadge_3-2.png",
       "bundleName": "thumbnail/common_event/badge_happy",
-      "sha256": "1dc043e4e7dd442c825b07ac277828980e4753c404e14fa8aa0b1fdf58de82f0",
-      "size": 15137,
+      "sha256": "8ee5e2225ff0d372095ad119fe5c609a933c3e25dce2829cf5aaf4c9b90dd836",
+      "size": 15152,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3"
     },
     {
       "path": "common_event/badge_happy/icon_eventBadge_4-2.png",
       "bundleName": "thumbnail/common_event/badge_happy",
+      "sha256": "a77686ee1993c98e8e4d7c3bb2734b91a60d746d330829c9ba65e284177d566e",
+      "size": 25646,
+      "width": 148,
+      "height": 152,
+      "sourceName": "icon_eventBadge_4"
+    },
+    {
+      "path": "common_event/badge_happy/icon_eventBadge_2.png",
+      "bundleName": "thumbnail/common_event/badge_happy",
+      "sha256": "36a5f2f3482841e01ae9d9d47f3445e876152d0d3661faf5f407fcf1771c4fef",
+      "size": 3899,
+      "width": 50,
+      "height": 50,
+      "sourceName": "icon_eventBadge_2-2"
+    },
+    {
+      "path": "common_event/badge_happy/icon_eventBadge_3.png",
+      "bundleName": "thumbnail/common_event/badge_happy",
+      "sha256": "1dc043e4e7dd442c825b07ac277828980e4753c404e14fa8aa0b1fdf58de82f0",
+      "size": 15137,
+      "width": 152,
+      "height": 152,
+      "sourceName": "icon_eventBadge_3-2"
+    },
+    {
+      "path": "common_event/badge_happy/icon_eventBadge_4.png",
+      "bundleName": "thumbnail/common_event/badge_happy",
       "sha256": "dc5d5c5f40580ddb38a8fd3a2c656510be159d205d33142010079b84bb3298d1",
       "size": 25686,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4-2"
     },
     {
-      "path": "common_event/badge_haruka/icon_eventBadge_1.png",
+      "path": "common_event/badge_haruka/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_haruka",
       "sha256": "e623fdf5aa4ecb62e1ccae84dd0cfc10b01b2c0f4b9e7f3431a54e4ffb9651e6",
       "size": 6937,
       "width": 70,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
     },
     {
       "path": "common_event/badge_haruka/icon_eventBadge_3.png",
@@ -35785,36 +35836,40 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_haruka/icon_eventBadge_4.png",
+      "path": "common_event/badge_haruka/icon_eventBadge_4-2.png",
       "bundleName": "thumbnail/common_event/badge_haruka",
       "sha256": "c46df283de0e07391cec01bf790867d7753340849c29d5f96088e8199b913024",
       "size": 21335,
       "width": 148,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4"
     },
     {
-      "path": "common_event/badge_haruka/icon_eventBadge_2.png",
+      "path": "common_event/badge_haruka/icon_eventBadge_2-2.png",
       "bundleName": "thumbnail/common_event/badge_haruka",
       "sha256": "2d181eb04014b2f43d69f225091169cd81c76f1b9a5c8d132a38a1113939d5f6",
       "size": 3234,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2"
     },
     {
-      "path": "common_event/badge_haruka/icon_eventBadge_4-2.png",
+      "path": "common_event/badge_haruka/icon_eventBadge_4.png",
       "bundleName": "thumbnail/common_event/badge_haruka",
       "sha256": "53cd844c75349347986d83fe7b58eafea98a5d2c2f0024f8344ffe66d80af6eb",
       "size": 21400,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4-2"
     },
     {
-      "path": "common_event/badge_haruka/icon_eventBadge_1-2.png",
+      "path": "common_event/badge_haruka/icon_eventBadge_1.png",
       "bundleName": "thumbnail/common_event/badge_haruka",
       "sha256": "b4a3da9e430a303a1caff5cd0ed84d1d613091e795f8bd191915fd3309f65e93",
       "size": 6867,
       "width": 80,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
       "path": "common_event/badge_haruka/icon_eventBadge_3-2.png",
@@ -35825,20 +35880,22 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_haruka/icon_eventBadge_2-2.png",
+      "path": "common_event/badge_haruka/icon_eventBadge_2.png",
       "bundleName": "thumbnail/common_event/badge_haruka",
       "sha256": "ff523b7e6983b9cf2335c05eedea0e05c033345591cb947ef979de6520dc7361",
       "size": 3185,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2-2"
     },
     {
-      "path": "common_event/badge_honami/icon_eventBadge_1.png",
+      "path": "common_event/badge_honami/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_honami",
       "sha256": "2cd8cc40d0afa09dfae87abf814d6379b52cd84a5a23a726515ce0d8110ac8c5",
       "size": 7464,
       "width": 70,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
     },
     {
       "path": "common_event/badge_honami/icon_eventBadge_4.png",
@@ -35849,12 +35906,13 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_honami/icon_eventBadge_1-2.png",
+      "path": "common_event/badge_honami/icon_eventBadge_1.png",
       "bundleName": "thumbnail/common_event/badge_honami",
       "sha256": "1be0f6fbf00adf3e4644b2740a8744b7ea112cbf4da524451c755335d05784b1",
       "size": 7400,
       "width": 80,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
       "path": "common_event/badge_honami/icon_eventBadge_3.png",
@@ -35865,12 +35923,13 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_honami/icon_eventBadge_2.png",
+      "path": "common_event/badge_honami/icon_eventBadge_2-2.png",
       "bundleName": "thumbnail/common_event/badge_honami",
       "sha256": "8e8344b36282310514e1d9c6ee6798fca941577e10a7dfcfe6a621f584355199",
       "size": 3552,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2"
     },
     {
       "path": "common_event/badge_honami/icon_eventBadge_4-2.png",
@@ -35889,20 +35948,22 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_honami/icon_eventBadge_2-2.png",
+      "path": "common_event/badge_honami/icon_eventBadge_2.png",
       "bundleName": "thumbnail/common_event/badge_honami",
       "sha256": "23b13a583f3876b57b831dce2c52b9ac48cfdb8e17bd8eccb3112fe068264a64",
       "size": 3489,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2-2"
     },
     {
-      "path": "common_event/badge_ichika/icon_eventBadge_3.png",
+      "path": "common_event/badge_ichika/icon_eventBadge_3-2.png",
       "bundleName": "thumbnail/common_event/badge_ichika",
       "sha256": "c97aa77d1fe94f0224b148f75d14c1825e5e3ce55f79d2bd3543ff4da3ac001e",
       "size": 15631,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3"
     },
     {
       "path": "common_event/badge_ichika/icon_eventBadge_4.png",
@@ -35921,12 +35982,13 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_ichika/icon_eventBadge_3-2.png",
+      "path": "common_event/badge_ichika/icon_eventBadge_3.png",
       "bundleName": "thumbnail/common_event/badge_ichika",
       "sha256": "57274ac14cd6c599de75301eaff0bb15a35153492e1a314904892e090c6912b9",
       "size": 15617,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3-2"
     },
     {
       "path": "common_event/badge_ichika/icon_eventBadge_2.png",
@@ -35945,28 +36007,31 @@
       "height": 48
     },
     {
-      "path": "common_event/badge_ichika/icon_eventBadge_1.png",
+      "path": "common_event/badge_ichika/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_ichika",
       "sha256": "f6e3a3bae0f5d8bb4af295816694b7323f06177451626e38c4b53e35138ee7b3",
       "size": 7167,
       "width": 70,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
     },
     {
-      "path": "common_event/badge_ichika/icon_eventBadge_1-2.png",
+      "path": "common_event/badge_ichika/icon_eventBadge_1.png",
       "bundleName": "thumbnail/common_event/badge_ichika",
       "sha256": "87e5ccbc57664a2ff173ff612f3f484b23c548d18e0457a045d52d392dac764a",
       "size": 7073,
       "width": 80,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
-      "path": "common_event/badge_idol/icon_eventBadge_3.png",
+      "path": "common_event/badge_idol/icon_eventBadge_3-2.png",
       "bundleName": "thumbnail/common_event/badge_idol",
       "sha256": "4f39d8b2bfa41a98e250ca07806b78c1ccb55a813667dd97c8832ce868478d1b",
       "size": 15339,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3"
     },
     {
       "path": "common_event/badge_idol/icon_eventBadge_2.png",
@@ -35977,44 +36042,49 @@
       "height": 48
     },
     {
-      "path": "common_event/badge_idol/icon_eventBadge_3-2.png",
+      "path": "common_event/badge_idol/icon_eventBadge_3.png",
       "bundleName": "thumbnail/common_event/badge_idol",
       "sha256": "a5e09f10d97256c4c265e8861734085bac5658ed5fe0bb7dae232fcbb3fbf6e6",
       "size": 15322,
       "width": 152,
-      "height": 152
-    },
-    {
-      "path": "common_event/badge_idol/icon_eventBadge_1.png",
-      "bundleName": "thumbnail/common_event/badge_idol",
-      "sha256": "4f8603720cfcb724307f4fb00ee55373370ec52adc652e6084dce17db0a912e9",
-      "size": 7329,
-      "width": 71,
-      "height": 72
+      "height": 152,
+      "sourceName": "icon_eventBadge_3-2"
     },
     {
       "path": "common_event/badge_idol/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_idol",
+      "sha256": "4f8603720cfcb724307f4fb00ee55373370ec52adc652e6084dce17db0a912e9",
+      "size": 7329,
+      "width": 71,
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
+    },
+    {
+      "path": "common_event/badge_idol/icon_eventBadge_1.png",
+      "bundleName": "thumbnail/common_event/badge_idol",
       "sha256": "a7de07d9b0166f4f81fa41bc15fbb731d6103504cec46ea3132fa26562e12d03",
       "size": 7357,
       "width": 80,
-      "height": 72
-    },
-    {
-      "path": "common_event/badge_idol/icon_eventBadge_4.png",
-      "bundleName": "thumbnail/common_event/badge_idol",
-      "sha256": "09525e59c31ed0eb8cd9517d0c3480d6670c56e8ff59de740cc291cf01dd5c5c",
-      "size": 22032,
-      "width": 150,
-      "height": 152
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
       "path": "common_event/badge_idol/icon_eventBadge_4-2.png",
       "bundleName": "thumbnail/common_event/badge_idol",
+      "sha256": "09525e59c31ed0eb8cd9517d0c3480d6670c56e8ff59de740cc291cf01dd5c5c",
+      "size": 22032,
+      "width": 150,
+      "height": 152,
+      "sourceName": "icon_eventBadge_4"
+    },
+    {
+      "path": "common_event/badge_idol/icon_eventBadge_4.png",
+      "bundleName": "thumbnail/common_event/badge_idol",
       "sha256": "af4e1a063762f07335b957b603059859264605715f7f229bf7dfaa45da9937b1",
       "size": 22052,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4-2"
     },
     {
       "path": "common_event/badge_idol/icon_eventBadge_2-2.png",
@@ -36025,20 +36095,22 @@
       "height": 48
     },
     {
-      "path": "common_event/badge_kaito/icon_eventBadge_1.png",
+      "path": "common_event/badge_kaito/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_kaito",
       "sha256": "38c2f91f34a6b667e220a54d2f4ad0a229fd0ae6c753fd4fefd564a591418729",
       "size": 6979,
       "width": 70,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
     },
     {
-      "path": "common_event/badge_kaito/icon_eventBadge_1-2.png",
+      "path": "common_event/badge_kaito/icon_eventBadge_1.png",
       "bundleName": "thumbnail/common_event/badge_kaito",
       "sha256": "a480f6cf313df4d7b1f18074f9c53b7d042e906d06884427adf42a6850bf657a",
       "size": 6871,
       "width": 80,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
       "path": "common_event/badge_kaito/icon_eventBadge_4.png",
@@ -36049,12 +36121,13 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_kaito/icon_eventBadge_2.png",
+      "path": "common_event/badge_kaito/icon_eventBadge_2-2.png",
       "bundleName": "thumbnail/common_event/badge_kaito",
       "sha256": "33794820c229790453ce32a568ae3a4ec821c3cd471c008bcdb759166966d448",
       "size": 3539,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2"
     },
     {
       "path": "common_event/badge_kaito/icon_eventBadge_4-2.png",
@@ -36065,36 +36138,40 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_kaito/icon_eventBadge_2-2.png",
+      "path": "common_event/badge_kaito/icon_eventBadge_2.png",
       "bundleName": "thumbnail/common_event/badge_kaito",
       "sha256": "31268df68d36106808e27b3a41c5399cdea91bd5dfd86ba5052f93b90be14713",
       "size": 3474,
       "width": 44,
-      "height": 48
-    },
-    {
-      "path": "common_event/badge_kaito/icon_eventBadge_3.png",
-      "bundleName": "thumbnail/common_event/badge_kaito",
-      "sha256": "1f71e5db94dadf8a4a7d19024a12feb25ae58e86db0f0d7c9d6f0d7f297a63ee",
-      "size": 14841,
-      "width": 152,
-      "height": 152
+      "height": 48,
+      "sourceName": "icon_eventBadge_2-2"
     },
     {
       "path": "common_event/badge_kaito/icon_eventBadge_3-2.png",
       "bundleName": "thumbnail/common_event/badge_kaito",
+      "sha256": "1f71e5db94dadf8a4a7d19024a12feb25ae58e86db0f0d7c9d6f0d7f297a63ee",
+      "size": 14841,
+      "width": 152,
+      "height": 152,
+      "sourceName": "icon_eventBadge_3"
+    },
+    {
+      "path": "common_event/badge_kaito/icon_eventBadge_3.png",
+      "bundleName": "thumbnail/common_event/badge_kaito",
       "sha256": "e9ba318df68460cd3ce7df18a122604c40a694686c7695045aa536ae978bdd20",
       "size": 14825,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3-2"
     },
     {
-      "path": "common_event/badge_kanade/icon_eventBadge_1.png",
+      "path": "common_event/badge_kanade/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_kanade",
       "sha256": "c8ae45a0fda0a39fd70866e8ba8dec6944fcf9377bc939a05299757c4796a050",
       "size": 7544,
       "width": 70,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
     },
     {
       "path": "common_event/badge_kanade/icon_eventBadge_2.png",
@@ -36121,20 +36198,22 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_kanade/icon_eventBadge_1-2.png",
+      "path": "common_event/badge_kanade/icon_eventBadge_1.png",
       "bundleName": "thumbnail/common_event/badge_kanade",
       "sha256": "226a6656248f5a29a4f3def2f2b8ccf8efa0560636cfffacd3c762af71510507",
       "size": 7452,
       "width": 80,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
-      "path": "common_event/badge_kanade/icon_eventBadge_3.png",
+      "path": "common_event/badge_kanade/icon_eventBadge_3-2.png",
       "bundleName": "thumbnail/common_event/badge_kanade",
       "sha256": "31dbf10d6b701bb5c32d26c991d7d3129948f4182e2234e8faae43f431cb7f51",
       "size": 16182,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3"
     },
     {
       "path": "common_event/badge_kanade/icon_eventBadge_2-2.png",
@@ -36145,12 +36224,13 @@
       "height": 48
     },
     {
-      "path": "common_event/badge_kanade/icon_eventBadge_3-2.png",
+      "path": "common_event/badge_kanade/icon_eventBadge_3.png",
       "bundleName": "thumbnail/common_event/badge_kanade",
       "sha256": "8eb4d27e9edc30dc8b5f084864fa8a3f25092285c3754320265c63d5184353b1",
       "size": 16165,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3-2"
     },
     {
       "path": "common_event/badge_kohane/icon_eventBadge_2.png",
@@ -36169,12 +36249,13 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_kohane/icon_eventBadge_3.png",
+      "path": "common_event/badge_kohane/icon_eventBadge_3-2.png",
       "bundleName": "thumbnail/common_event/badge_kohane",
       "sha256": "61d8258d1605edee00245f6f564beab1dd4190c505303a2e4f0a643e5cec7304",
       "size": 17084,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3"
     },
     {
       "path": "common_event/badge_kohane/icon_eventBadge_1.png",
@@ -36201,12 +36282,13 @@
       "height": 72
     },
     {
-      "path": "common_event/badge_kohane/icon_eventBadge_3-2.png",
+      "path": "common_event/badge_kohane/icon_eventBadge_3.png",
       "bundleName": "thumbnail/common_event/badge_kohane",
       "sha256": "39e89eca01b790bb2e65cdd77284fc545ddd499287053eec83f6993ba4af0dc7",
       "size": 17068,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3-2"
     },
     {
       "path": "common_event/badge_kohane/icon_eventBadge_4-2.png",
@@ -36217,76 +36299,85 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_len/icon_eventBadge_1.png",
+      "path": "common_event/badge_len/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_len",
       "sha256": "dd11e540560ddf6b9b6ce44281131dae4f163aafa14282a7d52dd14b3d88d700",
       "size": 6911,
       "width": 70,
-      "height": 72
-    },
-    {
-      "path": "common_event/badge_len/icon_eventBadge_3.png",
-      "bundleName": "thumbnail/common_event/badge_len",
-      "sha256": "064ff8c8c5f63cfe1c0d241ed3a701e22e13fc4ef936a8629f870b699dc98a0c",
-      "size": 14280,
-      "width": 152,
-      "height": 152
-    },
-    {
-      "path": "common_event/badge_len/icon_eventBadge_4.png",
-      "bundleName": "thumbnail/common_event/badge_len",
-      "sha256": "db9d881a7ada20a1f11143eba23585dc694156ef78c029264d1131af62f0094c",
-      "size": 20257,
-      "width": 148,
-      "height": 152
-    },
-    {
-      "path": "common_event/badge_len/icon_eventBadge_2.png",
-      "bundleName": "thumbnail/common_event/badge_len",
-      "sha256": "08c5a5b60385a42c4ea758e7a33a25af5e5cbb9e704b451d901e3072e1c40745",
-      "size": 3352,
-      "width": 44,
-      "height": 48
-    },
-    {
-      "path": "common_event/badge_len/icon_eventBadge_1-2.png",
-      "bundleName": "thumbnail/common_event/badge_len",
-      "sha256": "5191f549f1ec9059dc206fa2cc893c8bf08a4d414ac55078c17797336ed4e443",
-      "size": 6866,
-      "width": 80,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
     },
     {
       "path": "common_event/badge_len/icon_eventBadge_3-2.png",
       "bundleName": "thumbnail/common_event/badge_len",
-      "sha256": "9a9decf51e6398fb9f8f50acbae714592f29ffc29ce500dfea036103028fa416",
-      "size": 14265,
+      "sha256": "064ff8c8c5f63cfe1c0d241ed3a701e22e13fc4ef936a8629f870b699dc98a0c",
+      "size": 14280,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3"
     },
     {
       "path": "common_event/badge_len/icon_eventBadge_4-2.png",
       "bundleName": "thumbnail/common_event/badge_len",
-      "sha256": "746a910bf20bb50c2dc7435c6a5c7ccfa8ff5cdbc9b3c43cbd90576194b36c4c",
-      "size": 20309,
-      "width": 152,
-      "height": 152
+      "sha256": "db9d881a7ada20a1f11143eba23585dc694156ef78c029264d1131af62f0094c",
+      "size": 20257,
+      "width": 148,
+      "height": 152,
+      "sourceName": "icon_eventBadge_4"
     },
     {
       "path": "common_event/badge_len/icon_eventBadge_2-2.png",
       "bundleName": "thumbnail/common_event/badge_len",
+      "sha256": "08c5a5b60385a42c4ea758e7a33a25af5e5cbb9e704b451d901e3072e1c40745",
+      "size": 3352,
+      "width": 44,
+      "height": 48,
+      "sourceName": "icon_eventBadge_2"
+    },
+    {
+      "path": "common_event/badge_len/icon_eventBadge_1.png",
+      "bundleName": "thumbnail/common_event/badge_len",
+      "sha256": "5191f549f1ec9059dc206fa2cc893c8bf08a4d414ac55078c17797336ed4e443",
+      "size": 6866,
+      "width": 80,
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
+    },
+    {
+      "path": "common_event/badge_len/icon_eventBadge_3.png",
+      "bundleName": "thumbnail/common_event/badge_len",
+      "sha256": "9a9decf51e6398fb9f8f50acbae714592f29ffc29ce500dfea036103028fa416",
+      "size": 14265,
+      "width": 152,
+      "height": 152,
+      "sourceName": "icon_eventBadge_3-2"
+    },
+    {
+      "path": "common_event/badge_len/icon_eventBadge_4.png",
+      "bundleName": "thumbnail/common_event/badge_len",
+      "sha256": "746a910bf20bb50c2dc7435c6a5c7ccfa8ff5cdbc9b3c43cbd90576194b36c4c",
+      "size": 20309,
+      "width": 152,
+      "height": 152,
+      "sourceName": "icon_eventBadge_4-2"
+    },
+    {
+      "path": "common_event/badge_len/icon_eventBadge_2.png",
+      "bundleName": "thumbnail/common_event/badge_len",
       "sha256": "7cfcfdfa770ad42a68af5e90bc89fce550f5ae06a3d6a17e5b19c1c156a3191a",
       "size": 3296,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2-2"
     },
     {
-      "path": "common_event/badge_light_sound/icon_eventBadge_3.png",
+      "path": "common_event/badge_light_sound/icon_eventBadge_3-2.png",
       "bundleName": "thumbnail/common_event/badge_light_sound",
       "sha256": "d4f511e8bfe74e4d259eaf64341854d865529d804c51c861147affdeeee05ad2",
       "size": 16539,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3"
     },
     {
       "path": "common_event/badge_light_sound/icon_eventBadge_4.png",
@@ -36313,12 +36404,13 @@
       "height": 48
     },
     {
-      "path": "common_event/badge_light_sound/icon_eventBadge_1.png",
+      "path": "common_event/badge_light_sound/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_light_sound",
       "sha256": "d9023eb831872e8d88ace7cee6504237c35092626381aa57cc088597c7667c38",
       "size": 7569,
       "width": 71,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
     },
     {
       "path": "common_event/badge_light_sound/icon_eventBadge_4-2.png",
@@ -36329,20 +36421,22 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_light_sound/icon_eventBadge_3-2.png",
+      "path": "common_event/badge_light_sound/icon_eventBadge_3.png",
       "bundleName": "thumbnail/common_event/badge_light_sound",
       "sha256": "8cc0f469024da3fc4a0d44c103d54d25f6236cfb306fdcf958cd907ba203a58e",
       "size": 16520,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3-2"
     },
     {
-      "path": "common_event/badge_light_sound/icon_eventBadge_1-2.png",
+      "path": "common_event/badge_light_sound/icon_eventBadge_1.png",
       "bundleName": "thumbnail/common_event/badge_light_sound",
       "sha256": "c24fdc7a47c693e2cd79114c4fb2e971d55deeb943793fb7b33fa218433117e7",
       "size": 7597,
       "width": 80,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
       "path": "common_event/badge_luka/icon_eventBadge_4.png",
@@ -36369,12 +36463,13 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_luka/icon_eventBadge_1.png",
+      "path": "common_event/badge_luka/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_luka",
       "sha256": "cfd2c9d4d7cb5b1ac481e4a1b6d2e9544322a6949db9eead376f4c4a23fffd07",
       "size": 6744,
       "width": 70,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
     },
     {
       "path": "common_event/badge_luka/icon_eventBadge_3.png",
@@ -36393,12 +36488,13 @@
       "height": 48
     },
     {
-      "path": "common_event/badge_luka/icon_eventBadge_1-2.png",
+      "path": "common_event/badge_luka/icon_eventBadge_1.png",
       "bundleName": "thumbnail/common_event/badge_luka",
       "sha256": "254ec6a29297a35ff4d050c44357c16c83190fe4a52b2cb85071182ccda4cd1e",
       "size": 6714,
       "width": 80,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
       "path": "common_event/badge_luka/icon_eventBadge_3-2.png",
@@ -36417,12 +36513,13 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_mafuyu/icon_eventBadge_2.png",
+      "path": "common_event/badge_mafuyu/icon_eventBadge_2-2.png",
       "bundleName": "thumbnail/common_event/badge_mafuyu",
       "sha256": "84611fe8352117c6fbe7391d588e43ff32aa9e5d58e8b8f90702618864ecaee1",
       "size": 3583,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2"
     },
     {
       "path": "common_event/badge_mafuyu/icon_eventBadge_1.png",
@@ -36449,12 +36546,13 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_mafuyu/icon_eventBadge_2-2.png",
+      "path": "common_event/badge_mafuyu/icon_eventBadge_2.png",
       "bundleName": "thumbnail/common_event/badge_mafuyu",
       "sha256": "730e89da9bcc000894cc13a70685addd462a085e46c997ff4eda723fd2afe332",
       "size": 3525,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2-2"
     },
     {
       "path": "common_event/badge_mafuyu/icon_eventBadge_3.png",
@@ -36481,20 +36579,22 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_meiko/icon_eventBadge_2.png",
+      "path": "common_event/badge_meiko/icon_eventBadge_2-2.png",
       "bundleName": "thumbnail/common_event/badge_meiko",
       "sha256": "a08f3fb6640d767b08486ede55966c577b7f9c00e9743af2610251528fec2737",
       "size": 3266,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2"
     },
     {
-      "path": "common_event/badge_meiko/icon_eventBadge_2-2.png",
+      "path": "common_event/badge_meiko/icon_eventBadge_2.png",
       "bundleName": "thumbnail/common_event/badge_meiko",
       "sha256": "2e004a214550aae256ac48f48f1d16beecbcb6608e09cfd1863a8af05cead501",
       "size": 3201,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2-2"
     },
     {
       "path": "common_event/badge_meiko/icon_eventBadge_3.png",
@@ -36513,12 +36613,13 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_meiko/icon_eventBadge_1.png",
+      "path": "common_event/badge_meiko/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_meiko",
       "sha256": "67d1d4011cd9cb2d3dcfd802076c93b5a56a4e2263aff5c1928a559738f8369d",
       "size": 6714,
       "width": 70,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
     },
     {
       "path": "common_event/badge_meiko/icon_eventBadge_3-2.png",
@@ -36529,36 +36630,40 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_meiko/icon_eventBadge_1-2.png",
+      "path": "common_event/badge_meiko/icon_eventBadge_1.png",
       "bundleName": "thumbnail/common_event/badge_meiko",
       "sha256": "f5966dc765fac6c73974443a1495dceb3c4ff081fc867db4b2dc495b92a0e52d",
       "size": 6678,
       "width": 80,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
-      "path": "common_event/badge_miku/icon_eventBadge_4.png",
+      "path": "common_event/badge_miku/icon_eventBadge_4-2.png",
       "bundleName": "thumbnail/common_event/badge_miku",
       "sha256": "6072b48901d09950f73d44676f22d9de3e64804ad64cceb6f3dfe313d919767e",
       "size": 20397,
       "width": 148,
-      "height": 152
-    },
-    {
-      "path": "common_event/badge_miku/icon_eventBadge_1.png",
-      "bundleName": "thumbnail/common_event/badge_miku",
-      "sha256": "ea497b4fcc708d903fd36f37f1b4c5ae04374455f38497164ccf62298c41fcc2",
-      "size": 6827,
-      "width": 70,
-      "height": 72
+      "height": 152,
+      "sourceName": "icon_eventBadge_4"
     },
     {
       "path": "common_event/badge_miku/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_miku",
+      "sha256": "ea497b4fcc708d903fd36f37f1b4c5ae04374455f38497164ccf62298c41fcc2",
+      "size": 6827,
+      "width": 70,
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
+    },
+    {
+      "path": "common_event/badge_miku/icon_eventBadge_1.png",
+      "bundleName": "thumbnail/common_event/badge_miku",
       "sha256": "29c2614b1b6ae4a47d73cc62fcf45c429460f49012dc683618ecebbe8a895720",
       "size": 6738,
       "width": 80,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
       "path": "common_event/badge_miku/icon_eventBadge_3.png",
@@ -36569,20 +36674,22 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_miku/icon_eventBadge_4-2.png",
+      "path": "common_event/badge_miku/icon_eventBadge_4.png",
       "bundleName": "thumbnail/common_event/badge_miku",
       "sha256": "e38a41e14cdcd816b61c60de87f92e5796b3fcf5ad6f6e307c186ba5e7fd8f56",
       "size": 20432,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4-2"
     },
     {
-      "path": "common_event/badge_miku/icon_eventBadge_2.png",
+      "path": "common_event/badge_miku/icon_eventBadge_2-2.png",
       "bundleName": "thumbnail/common_event/badge_miku",
       "sha256": "dcaf5b0008956403e8e88fee523601da502375e239d41333a8ec2e5ea7a15086",
       "size": 3460,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2"
     },
     {
       "path": "common_event/badge_miku/icon_eventBadge_3-2.png",
@@ -36593,36 +36700,40 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_miku/icon_eventBadge_2-2.png",
+      "path": "common_event/badge_miku/icon_eventBadge_2.png",
       "bundleName": "thumbnail/common_event/badge_miku",
       "sha256": "50e3ed0aecbcf93f0bfcd5c1239317413d7098533ca9b1ce60088d09b683dd1e",
       "size": 3401,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2-2"
     },
     {
-      "path": "common_event/badge_minori/icon_eventBadge_1.png",
+      "path": "common_event/badge_minori/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_minori",
       "sha256": "1339377bb36aa24a0c2b3255916835e63f87738ec6e25791e4e9c837dc2460a0",
       "size": 6882,
       "width": 70,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
     },
     {
-      "path": "common_event/badge_minori/icon_eventBadge_4.png",
+      "path": "common_event/badge_minori/icon_eventBadge_4-2.png",
       "bundleName": "thumbnail/common_event/badge_minori",
       "sha256": "cf42fcf4fafd58de488cf8e298f590ffe949c265bb25dd66d2ed27325dbc1ba1",
       "size": 21281,
       "width": 148,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4"
     },
     {
-      "path": "common_event/badge_minori/icon_eventBadge_3.png",
+      "path": "common_event/badge_minori/icon_eventBadge_3-2.png",
       "bundleName": "thumbnail/common_event/badge_minori",
       "sha256": "7b922c790bdc33afcfff689d4a66561e9841fd606358abda08bb7d43b1f34483",
       "size": 14758,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3"
     },
     {
       "path": "common_event/badge_minori/icon_eventBadge_2.png",
@@ -36633,12 +36744,13 @@
       "height": 48
     },
     {
-      "path": "common_event/badge_minori/icon_eventBadge_4-2.png",
+      "path": "common_event/badge_minori/icon_eventBadge_4.png",
       "bundleName": "thumbnail/common_event/badge_minori",
       "sha256": "ec4b23e4073789322ed8406c28d2721ffe090661f751d5cac617b18853784d00",
       "size": 21376,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4-2"
     },
     {
       "path": "common_event/badge_minori/icon_eventBadge_2-2.png",
@@ -36649,20 +36761,22 @@
       "height": 48
     },
     {
-      "path": "common_event/badge_minori/icon_eventBadge_1-2.png",
+      "path": "common_event/badge_minori/icon_eventBadge_1.png",
       "bundleName": "thumbnail/common_event/badge_minori",
       "sha256": "c86fecfc163215ca94ccfab7993ab1af75af3a4edd9c184d93f61be28c9df10d",
       "size": 6825,
       "width": 80,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
-      "path": "common_event/badge_minori/icon_eventBadge_3-2.png",
+      "path": "common_event/badge_minori/icon_eventBadge_3.png",
       "bundleName": "thumbnail/common_event/badge_minori",
       "sha256": "a460a98c381ab03c957787c99fa688d3d205755ab61af2a195e3d3b799fac1d5",
       "size": 14741,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3-2"
     },
     {
       "path": "common_event/badge_mizuki/icon_eventBadge_3.png",
@@ -36673,12 +36787,13 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_mizuki/icon_eventBadge_1.png",
+      "path": "common_event/badge_mizuki/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_mizuki",
       "sha256": "f3631c811911868193c39707b281990f23c16c641b5587e76e8ac4b7ab379227",
       "size": 7364,
       "width": 70,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
     },
     {
       "path": "common_event/badge_mizuki/icon_eventBadge_4.png",
@@ -36689,28 +36804,31 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_mizuki/icon_eventBadge_2.png",
+      "path": "common_event/badge_mizuki/icon_eventBadge_2-2.png",
       "bundleName": "thumbnail/common_event/badge_mizuki",
       "sha256": "9e48af0dcfaadd87775a5c140527cd3805d2c2b93a1fb1fe225c60335e3a6c43",
       "size": 3522,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2"
     },
     {
-      "path": "common_event/badge_mizuki/icon_eventBadge_2-2.png",
+      "path": "common_event/badge_mizuki/icon_eventBadge_2.png",
       "bundleName": "thumbnail/common_event/badge_mizuki",
       "sha256": "5aefdc83e3736f72c994a6b9c5228f68eeb5b8a30f6f4dc2fe218f37b841b95d",
       "size": 3461,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2-2"
     },
     {
-      "path": "common_event/badge_mizuki/icon_eventBadge_1-2.png",
+      "path": "common_event/badge_mizuki/icon_eventBadge_1.png",
       "bundleName": "thumbnail/common_event/badge_mizuki",
       "sha256": "504235189f9ad9eac2a4d28a5efe78e3468f29fe209ef9df09224b29994136d7",
       "size": 7303,
       "width": 80,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
       "path": "common_event/badge_mizuki/icon_eventBadge_3-2.png",
@@ -36737,52 +36855,58 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_mysterious/icon_eventBadge_4.png",
+      "path": "common_event/badge_mysterious/icon_eventBadge_4-2.png",
       "bundleName": "thumbnail/common_event/badge_mysterious",
       "sha256": "e3160b4044583ed5c2f639ba8be28312286fed1cf254c6cfc143cc2e12a5afe3",
       "size": 27424,
       "width": 148,
-      "height": 152
-    },
-    {
-      "path": "common_event/badge_mysterious/icon_eventBadge_2.png",
-      "bundleName": "thumbnail/common_event/badge_mysterious",
-      "sha256": "d1f631893fc6337a00f64fcb889414013025c7182cdb8829495d2b9501f97312",
-      "size": 4028,
-      "width": 50,
-      "height": 50
-    },
-    {
-      "path": "common_event/badge_mysterious/icon_eventBadge_4-2.png",
-      "bundleName": "thumbnail/common_event/badge_mysterious",
-      "sha256": "0d9371c65c0fdfee31d04fa5f0eb1b692ea307173cd7c81b717cf9815e71badd",
-      "size": 27455,
-      "width": 152,
-      "height": 152
-    },
-    {
-      "path": "common_event/badge_mysterious/icon_eventBadge_1.png",
-      "bundleName": "thumbnail/common_event/badge_mysterious",
-      "sha256": "67a2c6557bbcddc465f60e58ba11acb9332a0828fd3006049975ac9001df4bce",
-      "size": 7171,
-      "width": 70,
-      "height": 72
+      "height": 152,
+      "sourceName": "icon_eventBadge_4"
     },
     {
       "path": "common_event/badge_mysterious/icon_eventBadge_2-2.png",
       "bundleName": "thumbnail/common_event/badge_mysterious",
-      "sha256": "2e097998c7d4b9a655039c83e5d8159fb6ea82af3b477bf72e65be3f7936e2d7",
-      "size": 3945,
+      "sha256": "d1f631893fc6337a00f64fcb889414013025c7182cdb8829495d2b9501f97312",
+      "size": 4028,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_eventBadge_2"
+    },
+    {
+      "path": "common_event/badge_mysterious/icon_eventBadge_4.png",
+      "bundleName": "thumbnail/common_event/badge_mysterious",
+      "sha256": "0d9371c65c0fdfee31d04fa5f0eb1b692ea307173cd7c81b717cf9815e71badd",
+      "size": 27455,
+      "width": 152,
+      "height": 152,
+      "sourceName": "icon_eventBadge_4-2"
     },
     {
       "path": "common_event/badge_mysterious/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_mysterious",
+      "sha256": "67a2c6557bbcddc465f60e58ba11acb9332a0828fd3006049975ac9001df4bce",
+      "size": 7171,
+      "width": 70,
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
+    },
+    {
+      "path": "common_event/badge_mysterious/icon_eventBadge_2.png",
+      "bundleName": "thumbnail/common_event/badge_mysterious",
+      "sha256": "2e097998c7d4b9a655039c83e5d8159fb6ea82af3b477bf72e65be3f7936e2d7",
+      "size": 3945,
+      "width": 50,
+      "height": 50,
+      "sourceName": "icon_eventBadge_2-2"
+    },
+    {
+      "path": "common_event/badge_mysterious/icon_eventBadge_1.png",
+      "bundleName": "thumbnail/common_event/badge_mysterious",
       "sha256": "ccf95b678f2d1d3b417212e9efa03eded0d4e40a3b6c24c543a55fc9604b02a8",
       "size": 7073,
       "width": 80,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
       "path": "common_event/badge_mysterious/icon_eventBadge_3-2.png",
@@ -36817,36 +36941,40 @@
       "height": 48
     },
     {
-      "path": "common_event/badge_nene/icon_eventBadge_1.png",
+      "path": "common_event/badge_nene/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_nene",
       "sha256": "6978cf517017f525e7794b028b509e0510fe12fca5a1abdcaf00d38a46909d67",
       "size": 7271,
       "width": 70,
-      "height": 72
-    },
-    {
-      "path": "common_event/badge_nene/icon_eventBadge_3.png",
-      "bundleName": "thumbnail/common_event/badge_nene",
-      "sha256": "c6a371afac283e173baf5415bca6b4084dd9361e3204372a1b6cae5cae6685a1",
-      "size": 15913,
-      "width": 152,
-      "height": 152
-    },
-    {
-      "path": "common_event/badge_nene/icon_eventBadge_1-2.png",
-      "bundleName": "thumbnail/common_event/badge_nene",
-      "sha256": "0521a2149e046c60ef51df3c1a410fee16d61eacaaddaf2bba1d3fb682ff6969",
-      "size": 7167,
-      "width": 80,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
     },
     {
       "path": "common_event/badge_nene/icon_eventBadge_3-2.png",
       "bundleName": "thumbnail/common_event/badge_nene",
+      "sha256": "c6a371afac283e173baf5415bca6b4084dd9361e3204372a1b6cae5cae6685a1",
+      "size": 15913,
+      "width": 152,
+      "height": 152,
+      "sourceName": "icon_eventBadge_3"
+    },
+    {
+      "path": "common_event/badge_nene/icon_eventBadge_1.png",
+      "bundleName": "thumbnail/common_event/badge_nene",
+      "sha256": "0521a2149e046c60ef51df3c1a410fee16d61eacaaddaf2bba1d3fb682ff6969",
+      "size": 7167,
+      "width": 80,
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
+    },
+    {
+      "path": "common_event/badge_nene/icon_eventBadge_3.png",
+      "bundleName": "thumbnail/common_event/badge_nene",
       "sha256": "547096dde8e912348e31b87d35731d63d7efd867baff5c76f7c3c05848e316e7",
       "size": 15898,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3-2"
     },
     {
       "path": "common_event/badge_nene/icon_eventBadge_4-2.png",
@@ -36881,12 +37009,13 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_piapro/icon_eventBadge_3.png",
+      "path": "common_event/badge_piapro/icon_eventBadge_3-2.png",
       "bundleName": "thumbnail/common_event/badge_piapro",
       "sha256": "5ba34dfa54add7c70efa965b2674e601922c143507581b285ce5c555ec19a02e",
       "size": 14619,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3"
     },
     {
       "path": "common_event/badge_piapro/icon_eventBadge_1.png",
@@ -36905,12 +37034,13 @@
       "height": 72
     },
     {
-      "path": "common_event/badge_piapro/icon_eventBadge_3-2.png",
+      "path": "common_event/badge_piapro/icon_eventBadge_3.png",
       "bundleName": "thumbnail/common_event/badge_piapro",
       "sha256": "5ac074152844199bb55e11c5bf924a9c4c4a44aff4765ab6f9f1b2f0b2475439",
       "size": 14604,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3-2"
     },
     {
       "path": "common_event/badge_piapro/icon_eventBadge_4-2.png",
@@ -36937,12 +37067,13 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_pure/icon_eventBadge_4.png",
+      "path": "common_event/badge_pure/icon_eventBadge_4-2.png",
       "bundleName": "thumbnail/common_event/badge_pure",
       "sha256": "b976535691fab43155a9f299416d52b91afe21703fe3ca412c4a01983303f47a",
       "size": 27039,
       "width": 148,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4"
     },
     {
       "path": "common_event/badge_pure/icon_eventBadge_3-2.png",
@@ -36969,12 +37100,13 @@
       "height": 72
     },
     {
-      "path": "common_event/badge_pure/icon_eventBadge_4-2.png",
+      "path": "common_event/badge_pure/icon_eventBadge_4.png",
       "bundleName": "thumbnail/common_event/badge_pure",
       "sha256": "ac4c7041d14419658125055f438791e7f97c006dbb9a18613807d490bf081f8a",
       "size": 26956,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4-2"
     },
     {
       "path": "common_event/badge_pure/icon_eventBadge_1-2.png",
@@ -37001,12 +37133,13 @@
       "height": 72
     },
     {
-      "path": "common_event/badge_rin/icon_eventBadge_4.png",
+      "path": "common_event/badge_rin/icon_eventBadge_4-2.png",
       "bundleName": "thumbnail/common_event/badge_rin",
       "sha256": "689c119d4459aadd59f58582548c482af7b74ad10ee8112b11cf1343a07e1cac",
       "size": 20057,
       "width": 148,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4"
     },
     {
       "path": "common_event/badge_rin/icon_eventBadge_1-2.png",
@@ -37017,12 +37150,13 @@
       "height": 72
     },
     {
-      "path": "common_event/badge_rin/icon_eventBadge_4-2.png",
+      "path": "common_event/badge_rin/icon_eventBadge_4.png",
       "bundleName": "thumbnail/common_event/badge_rin",
       "sha256": "9c87478eb51d7c8ddf395580c1074e5c614c3886616ad34dddc0ef028c77706c",
       "size": 20105,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4-2"
     },
     {
       "path": "common_event/badge_rin/icon_eventBadge_3.png",
@@ -37081,12 +37215,13 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_rui/icon_eventBadge_4.png",
+      "path": "common_event/badge_rui/icon_eventBadge_4-2.png",
       "bundleName": "thumbnail/common_event/badge_rui",
       "sha256": "66d1ee891bd814a5da93735fe29c0846210ed16925a02def73a8c86bc0e67c85",
       "size": 22396,
       "width": 148,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4"
     },
     {
       "path": "common_event/badge_rui/icon_eventBadge_1-2.png",
@@ -37105,12 +37240,13 @@
       "height": 48
     },
     {
-      "path": "common_event/badge_rui/icon_eventBadge_4-2.png",
+      "path": "common_event/badge_rui/icon_eventBadge_4.png",
       "bundleName": "thumbnail/common_event/badge_rui",
       "sha256": "2e6da74923ceb64247de086968e190557b0d8e9b96614b2ed6d40f023fbba7cb",
       "size": 22393,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4-2"
     },
     {
       "path": "common_event/badge_saki/icon_eventBadge_2.png",
@@ -37121,12 +37257,13 @@
       "height": 48
     },
     {
-      "path": "common_event/badge_saki/icon_eventBadge_3.png",
+      "path": "common_event/badge_saki/icon_eventBadge_3-2.png",
       "bundleName": "thumbnail/common_event/badge_saki",
       "sha256": "b3458c8848c1144eeed50faece05d5c5b1ca1aa5541ab5747d97dd7794a67479",
       "size": 15288,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3"
     },
     {
       "path": "common_event/badge_saki/icon_eventBadge_1.png",
@@ -37137,20 +37274,22 @@
       "height": 72
     },
     {
-      "path": "common_event/badge_saki/icon_eventBadge_4.png",
+      "path": "common_event/badge_saki/icon_eventBadge_4-2.png",
       "bundleName": "thumbnail/common_event/badge_saki",
       "sha256": "af9cc48c381470750c7ab5e5d6dff4ebe4d7d1a04f93362ae866999117549231",
       "size": 22539,
       "width": 148,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4"
     },
     {
-      "path": "common_event/badge_saki/icon_eventBadge_3-2.png",
+      "path": "common_event/badge_saki/icon_eventBadge_3.png",
       "bundleName": "thumbnail/common_event/badge_saki",
       "sha256": "be73bd0bb15d5670a8240d24303a9dd9b35c4763ef1beb3e1e55d4946823747d",
       "size": 15272,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3-2"
     },
     {
       "path": "common_event/badge_saki/icon_eventBadge_2-2.png",
@@ -37169,12 +37308,13 @@
       "height": 72
     },
     {
-      "path": "common_event/badge_saki/icon_eventBadge_4-2.png",
+      "path": "common_event/badge_saki/icon_eventBadge_4.png",
       "bundleName": "thumbnail/common_event/badge_saki",
       "sha256": "c30cf54a91ed35573f0b9581f9c938435ca7988e51d62aa74621ec1c5f1d8652",
       "size": 22537,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4-2"
     },
     {
       "path": "common_event/badge_school_refusal/icon_eventBadge_2.png",
@@ -37201,12 +37341,13 @@
       "height": 48
     },
     {
-      "path": "common_event/badge_school_refusal/icon_eventBadge_1.png",
+      "path": "common_event/badge_school_refusal/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_school_refusal",
       "sha256": "3f77b53e2295af2b8d7e26107d278c9c3159f8b624a5071a651d0462242c6191",
       "size": 7908,
       "width": 71,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
     },
     {
       "path": "common_event/badge_school_refusal/icon_eventBadge_4-2.png",
@@ -37217,28 +37358,31 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_school_refusal/icon_eventBadge_3.png",
+      "path": "common_event/badge_school_refusal/icon_eventBadge_3-2.png",
       "bundleName": "thumbnail/common_event/badge_school_refusal",
       "sha256": "106a5aded96fcd5818d63215d76da4f7699b388442e50258ecb08e218d64d3de",
       "size": 17187,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3"
     },
     {
-      "path": "common_event/badge_school_refusal/icon_eventBadge_1-2.png",
+      "path": "common_event/badge_school_refusal/icon_eventBadge_1.png",
       "bundleName": "thumbnail/common_event/badge_school_refusal",
       "sha256": "ef18bea83a9d3d2a8f90b4d287e9041a682731328196567dff7a5085842e4a8f",
       "size": 7914,
       "width": 80,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
-      "path": "common_event/badge_school_refusal/icon_eventBadge_3-2.png",
+      "path": "common_event/badge_school_refusal/icon_eventBadge_3.png",
       "bundleName": "thumbnail/common_event/badge_school_refusal",
       "sha256": "99772c15ea8fb10517b7c69c45f9c2e269b10f6e495bc89af9a06833b93d9c20",
       "size": 17174,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3-2"
     },
     {
       "path": "common_event/badge_shiho/icon_eventBadge_4.png",
@@ -37249,20 +37393,22 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_shiho/icon_eventBadge_1.png",
+      "path": "common_event/badge_shiho/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_shiho",
       "sha256": "d0f1485052d4c536e57766f2962902c20ec90bd7342511a3e99e06d030c4a05b",
       "size": 7238,
       "width": 70,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
     },
     {
-      "path": "common_event/badge_shiho/icon_eventBadge_2.png",
+      "path": "common_event/badge_shiho/icon_eventBadge_2-2.png",
       "bundleName": "thumbnail/common_event/badge_shiho",
       "sha256": "0cea289ad5024eb87106c420980e7fafdc5b565c6ea6a52e8930265b9f83edfe",
       "size": 3548,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2"
     },
     {
       "path": "common_event/badge_shiho/icon_eventBadge_3.png",
@@ -37273,12 +37419,13 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_shiho/icon_eventBadge_1-2.png",
+      "path": "common_event/badge_shiho/icon_eventBadge_1.png",
       "bundleName": "thumbnail/common_event/badge_shiho",
       "sha256": "13f8fc2bb3466434d0130fa82e5208cdbdf4782dfb13cf862c5cdb0077209ff5",
       "size": 7165,
       "width": 80,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
       "path": "common_event/badge_shiho/icon_eventBadge_3-2.png",
@@ -37297,28 +37444,31 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_shiho/icon_eventBadge_2-2.png",
+      "path": "common_event/badge_shiho/icon_eventBadge_2.png",
       "bundleName": "thumbnail/common_event/badge_shiho",
       "sha256": "9048d6b9990a630bfbd91dccd795fb4166165e28d00b8589c4e4f8bb1c6aa676",
       "size": 3492,
       "width": 44,
-      "height": 48
-    },
-    {
-      "path": "common_event/badge_shizuku/icon_eventBadge_2.png",
-      "bundleName": "thumbnail/common_event/badge_shizuku",
-      "sha256": "ca21beb41202da9256653072f3ae062a2d53ff18632b6149fe489a7d12c9f4b9",
-      "size": 3342,
-      "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2-2"
     },
     {
       "path": "common_event/badge_shizuku/icon_eventBadge_2-2.png",
       "bundleName": "thumbnail/common_event/badge_shizuku",
+      "sha256": "ca21beb41202da9256653072f3ae062a2d53ff18632b6149fe489a7d12c9f4b9",
+      "size": 3342,
+      "width": 44,
+      "height": 48,
+      "sourceName": "icon_eventBadge_2"
+    },
+    {
+      "path": "common_event/badge_shizuku/icon_eventBadge_2.png",
+      "bundleName": "thumbnail/common_event/badge_shizuku",
       "sha256": "f43bd61aebb438ade412127aa3f1d71c49dd87ff4191a8d25314a7897ddfd1b2",
       "size": 3273,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2-2"
     },
     {
       "path": "common_event/badge_shizuku/icon_eventBadge_3.png",
@@ -37345,12 +37495,13 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_shizuku/icon_eventBadge_1.png",
+      "path": "common_event/badge_shizuku/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_shizuku",
       "sha256": "7d234b33b1cc21fac59a8681c543f6b0da9dabb6e2772fc5e25a0d66dc39eb19",
       "size": 7096,
       "width": 70,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
     },
     {
       "path": "common_event/badge_shizuku/icon_eventBadge_4-2.png",
@@ -37361,12 +37512,13 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_shizuku/icon_eventBadge_1-2.png",
+      "path": "common_event/badge_shizuku/icon_eventBadge_1.png",
       "bundleName": "thumbnail/common_event/badge_shizuku",
       "sha256": "8a1d0c8c1ea580bb91c8849f3ffe783781fa0402fbc1fa3916dbf706f5efb433",
       "size": 7048,
       "width": 80,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
       "path": "common_event/badge_street/icon_eventBadge_1.png",
@@ -37433,12 +37585,13 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_theme_park/icon_eventBadge_2.png",
+      "path": "common_event/badge_theme_park/icon_eventBadge_2-2.png",
       "bundleName": "thumbnail/common_event/badge_theme_park",
       "sha256": "98ab79e83ae82f4276d0d28b0be3578df2a45a9058982dc6cf6180cb2150ef63",
       "size": 2977,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2"
     },
     {
       "path": "common_event/badge_theme_park/icon_eventBadge_1.png",
@@ -37449,12 +37602,13 @@
       "height": 72
     },
     {
-      "path": "common_event/badge_theme_park/icon_eventBadge_3.png",
+      "path": "common_event/badge_theme_park/icon_eventBadge_3-2.png",
       "bundleName": "thumbnail/common_event/badge_theme_park",
       "sha256": "509547210317afa4086bf932afdebf9c6c09d4367e52c3598fa0f0dfa76a6a86",
       "size": 16805,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3"
     },
     {
       "path": "common_event/badge_theme_park/icon_eventBadge_1-2.png",
@@ -37481,28 +37635,31 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_theme_park/icon_eventBadge_3-2.png",
+      "path": "common_event/badge_theme_park/icon_eventBadge_3.png",
       "bundleName": "thumbnail/common_event/badge_theme_park",
       "sha256": "2d9edffc7fbc748c5e733d5fa4defcecba74208c0a3b77404865dc5ec014b280",
       "size": 16779,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_3-2"
     },
     {
-      "path": "common_event/badge_theme_park/icon_eventBadge_2-2.png",
+      "path": "common_event/badge_theme_park/icon_eventBadge_2.png",
       "bundleName": "thumbnail/common_event/badge_theme_park",
       "sha256": "15e89d41a7d7923a8afa531c6c6d54c2e9ba84c74e7a3c48671122c22a6fa8ad",
       "size": 2980,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2-2"
     },
     {
-      "path": "common_event/badge_touya/icon_eventBadge_1.png",
+      "path": "common_event/badge_touya/icon_eventBadge_1-2.png",
       "bundleName": "thumbnail/common_event/badge_touya",
       "sha256": "ff252a60ae8e5c7aee76b5cbca1eb8686cb6f1773179a05119cf26b86db0440a",
       "size": 7991,
       "width": 70,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1"
     },
     {
       "path": "common_event/badge_touya/icon_eventBadge_3.png",
@@ -37513,20 +37670,22 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_touya/icon_eventBadge_4.png",
+      "path": "common_event/badge_touya/icon_eventBadge_4-2.png",
       "bundleName": "thumbnail/common_event/badge_touya",
       "sha256": "82e3961158c8b5a32b3f384843a03907b185ca7d362bd075b66f33b00fb7ad72",
       "size": 25355,
       "width": 148,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4"
     },
     {
-      "path": "common_event/badge_touya/icon_eventBadge_1-2.png",
+      "path": "common_event/badge_touya/icon_eventBadge_1.png",
       "bundleName": "thumbnail/common_event/badge_touya",
       "sha256": "282cce92f158cbc29f4c9c33ede674532c70d823c3b9db7473caf057f0c40ae4",
       "size": 7880,
       "width": 80,
-      "height": 72
+      "height": 72,
+      "sourceName": "icon_eventBadge_1-2"
     },
     {
       "path": "common_event/badge_touya/icon_eventBadge_3-2.png",
@@ -37553,12 +37712,13 @@
       "height": 48
     },
     {
-      "path": "common_event/badge_touya/icon_eventBadge_4-2.png",
+      "path": "common_event/badge_touya/icon_eventBadge_4.png",
       "bundleName": "thumbnail/common_event/badge_touya",
       "sha256": "b4608a6525acbb114e9ce45f6ff7e86c47870006e7cd76306903b88b793f8f3f",
       "size": 25454,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4-2"
     },
     {
       "path": "common_event/badge_tsukasa/icon_eventBadge_3.png",
@@ -37569,28 +37729,31 @@
       "height": 152
     },
     {
-      "path": "common_event/badge_tsukasa/icon_eventBadge_4.png",
+      "path": "common_event/badge_tsukasa/icon_eventBadge_4-2.png",
       "bundleName": "thumbnail/common_event/badge_tsukasa",
       "sha256": "65b1f6d7b4039cd32d1118b403ae90f3cb708cec7fdc6819336284d0c0da676b",
       "size": 21977,
       "width": 148,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4"
     },
     {
-      "path": "common_event/badge_tsukasa/icon_eventBadge_4-2.png",
+      "path": "common_event/badge_tsukasa/icon_eventBadge_4.png",
       "bundleName": "thumbnail/common_event/badge_tsukasa",
       "sha256": "34013e5998bb40b61c3d632ad44bf6d9921e5081a8455c0c3662c37ba06aa2ec",
       "size": 21957,
       "width": 152,
-      "height": 152
+      "height": 152,
+      "sourceName": "icon_eventBadge_4-2"
     },
     {
-      "path": "common_event/badge_tsukasa/icon_eventBadge_2.png",
+      "path": "common_event/badge_tsukasa/icon_eventBadge_2-2.png",
       "bundleName": "thumbnail/common_event/badge_tsukasa",
       "sha256": "0c5ba26da40ba37b9306483e91b576bf4efb2bc50a5709b0b5f5dbbd2df66e6e",
       "size": 3424,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2"
     },
     {
       "path": "common_event/badge_tsukasa/icon_eventBadge_3-2.png",
@@ -37609,12 +37772,13 @@
       "height": 72
     },
     {
-      "path": "common_event/badge_tsukasa/icon_eventBadge_2-2.png",
+      "path": "common_event/badge_tsukasa/icon_eventBadge_2.png",
       "bundleName": "thumbnail/common_event/badge_tsukasa",
       "sha256": "ccd07064e7eec2a63503b9b588efb1ec7774a8aba9d0875eeb117958763bee43",
       "size": 3378,
       "width": 44,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_eventBadge_2-2"
     },
     {
       "path": "common_event/badge_tsukasa/icon_eventBadge_1-2.png",
@@ -37633,12 +37797,13 @@
       "height": 50
     },
     {
-      "path": "common_event/heart/icon_heartCrystal.png",
+      "path": "common_event/heart/icon_heartCrystal-2.png",
       "bundleName": "thumbnail/common_event/heart",
       "sha256": "a0b7ea3fa3c0f2613027c7fdb8adbd7e8aabe92b65801e05ded46b72a24d7a21",
       "size": 2756,
       "width": 49,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_heartCrystal"
     },
     {
       "path": "common_event/heart/icon_memoria_39.png",
@@ -37649,12 +37814,13 @@
       "height": 50
     },
     {
-      "path": "common_event/heart/icon_memoria_36.png",
+      "path": "common_event/heart/icon_memoria_36-2.png",
       "bundleName": "thumbnail/common_event/heart",
       "sha256": "2ef3cec6d649ee5a64ea90aa50d4d216f4e7e1a874c89192f2ac359a28c83542",
       "size": 3430,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_memoria_36"
     },
     {
       "path": "common_event/heart/icon_memoria_45.png",
@@ -37681,12 +37847,13 @@
       "height": 50
     },
     {
-      "path": "common_event/heart/icon_memoria_47.png",
+      "path": "common_event/heart/icon_memoria_47-2.png",
       "bundleName": "thumbnail/common_event/heart",
       "sha256": "f9f618adf431b5cb65fe63f3ae957906a87537a66e40d0a4f51a4bdc5722e466",
       "size": 3181,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_memoria_47"
     },
     {
       "path": "common_event/heart/icon_memoria_45-2.png",
@@ -37697,12 +37864,13 @@
       "height": 50
     },
     {
-      "path": "common_event/heart/icon_memoria_54.png",
+      "path": "common_event/heart/icon_memoria_54-2.png",
       "bundleName": "thumbnail/common_event/heart",
       "sha256": "2c0c5b1241109c3f5f7f65f0456443179037aba2d423e74f74e59dbcc56b2070",
       "size": 3552,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_memoria_54"
     },
     {
       "path": "common_event/heart/icon_memoria_40-2.png",
@@ -37729,12 +37897,13 @@
       "height": 50
     },
     {
-      "path": "common_event/heart/icon_memoria_44.png",
+      "path": "common_event/heart/icon_memoria_44-2.png",
       "bundleName": "thumbnail/common_event/heart",
       "sha256": "00b42f4f6f45c79e769266f4bd25faf4d6853c96a558f4468507ead6fe4aded2",
       "size": 3330,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_memoria_44"
     },
     {
       "path": "common_event/heart/icon_memoria_46.png",
@@ -37761,12 +37930,13 @@
       "height": 50
     },
     {
-      "path": "common_event/heart/icon_memoria_44-2.png",
+      "path": "common_event/heart/icon_memoria_44.png",
       "bundleName": "thumbnail/common_event/heart",
       "sha256": "a3e9ea68192cd02d01bf84abed7b2a92bc5a1e937d8c91bbe2c3e2c33b7d02ab",
       "size": 3284,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_memoria_44-2"
     },
     {
       "path": "common_event/heart/icon_memoria_42.png",
@@ -37801,20 +37971,22 @@
       "height": 50
     },
     {
-      "path": "common_event/heart/icon_memoria_41.png",
+      "path": "common_event/heart/icon_memoria_41-2.png",
       "bundleName": "thumbnail/common_event/heart",
       "sha256": "6e37e1ae799461a71580cac6b5382686a3bef293be468f7dbb509e55ae0f6564",
       "size": 3243,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_memoria_41"
     },
     {
-      "path": "common_event/heart/icon_memoria_51.png",
+      "path": "common_event/heart/icon_memoria_51-2.png",
       "bundleName": "thumbnail/common_event/heart",
       "sha256": "ab1179be62c3a6c84945bf673cc8d8cd2762c9536d7772f32674166e819c6647",
       "size": 3698,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_memoria_51"
     },
     {
       "path": "common_event/heart/icon_memoria_52-2.png",
@@ -37825,44 +37997,49 @@
       "height": 50
     },
     {
-      "path": "common_event/heart/icon_memoria_54-2.png",
+      "path": "common_event/heart/icon_memoria_54.png",
       "bundleName": "thumbnail/common_event/heart",
       "sha256": "4b77f6f65dc303c7e1841275981ece1783f1b3cb64eaeec0fc4531027908dfa7",
       "size": 3506,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_memoria_54-2"
     },
     {
-      "path": "common_event/heart/icon_memoria_48.png",
+      "path": "common_event/heart/icon_memoria_48-2.png",
       "bundleName": "thumbnail/common_event/heart",
       "sha256": "c7a6cf3dff82ca3d9e54095df739b2350a2cad9823c69dd14eb68dc3c86fffa1",
       "size": 3370,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_memoria_48"
     },
     {
-      "path": "common_event/heart/icon_memoria_51-2.png",
+      "path": "common_event/heart/icon_memoria_51.png",
       "bundleName": "thumbnail/common_event/heart",
       "sha256": "ed67d3fe0a3b575473cd33585169218ea4945b0fe4f4e0e2cba13fbac6d9cf3a",
       "size": 3638,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_memoria_51-2"
     },
     {
-      "path": "common_event/heart/icon_memoria_41-2.png",
+      "path": "common_event/heart/icon_memoria_41.png",
       "bundleName": "thumbnail/common_event/heart",
       "sha256": "c6b6f28beae63372eb06e93ccf8985f6fbcf36ccd050071d597ea1a276250f06",
       "size": 3192,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_memoria_41-2"
     },
     {
-      "path": "common_event/heart/icon_heartCrystal-2.png",
+      "path": "common_event/heart/icon_heartCrystal.png",
       "bundleName": "thumbnail/common_event/heart",
       "sha256": "d31418079c345d7a24547e8993da79da3eeafa41dc070578dcf5b6068ba6ed18",
       "size": 2672,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_heartCrystal-2"
     },
     {
       "path": "common_event/heart/icon_memoria_35.png",
@@ -37873,20 +38050,22 @@
       "height": 50
     },
     {
-      "path": "common_event/heart/icon_memoria_49.png",
+      "path": "common_event/heart/icon_memoria_49-2.png",
       "bundleName": "thumbnail/common_event/heart",
       "sha256": "0e13f1a4450e126d5841f459bf1d3b25c814370d3c27d015928048a609ba6201",
       "size": 3472,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_memoria_49"
     },
     {
-      "path": "common_event/heart/icon_memoria_48-2.png",
+      "path": "common_event/heart/icon_memoria_48.png",
       "bundleName": "thumbnail/common_event/heart",
       "sha256": "849e227348d5109ee828ba3aab48e5b99868c07ae8cee788174542592bb18a27",
       "size": 3311,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_memoria_48-2"
     },
     {
       "path": "common_event/heart/icon_memoria-2.png",
@@ -37913,12 +38092,13 @@
       "height": 50
     },
     {
-      "path": "common_event/heart/icon_memoria_50.png",
+      "path": "common_event/heart/icon_memoria_50-2.png",
       "bundleName": "thumbnail/common_event/heart",
       "sha256": "50095aefd4cef2015be8ae5b7c7d54102637dfb78d02c44607958ac688c5c481",
       "size": 3341,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_memoria_50"
     },
     {
       "path": "common_event/heart/icon_memoria_43-2.png",
@@ -37929,12 +38109,13 @@
       "height": 50
     },
     {
-      "path": "common_event/heart/icon_memoria_50-2.png",
+      "path": "common_event/heart/icon_memoria_50.png",
       "bundleName": "thumbnail/common_event/heart",
       "sha256": "8f26491f3862f94e0c351c9469bd2531e85241b1ee2e33eac6899ad1bf5a328f",
       "size": 3282,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_memoria_50-2"
     },
     {
       "path": "common_event/heart/icon_memoria_46-2.png",
@@ -37945,28 +38126,31 @@
       "height": 50
     },
     {
-      "path": "common_event/heart/icon_memoria_49-2.png",
+      "path": "common_event/heart/icon_memoria_49.png",
       "bundleName": "thumbnail/common_event/heart",
       "sha256": "f9d7090bf3a2086402ede130568a2eeadb3c74cbb7cbeff9adda9716a2bed040",
       "size": 3401,
       "width": 50,
-      "height": 50
-    },
-    {
-      "path": "common_event/heart/icon_memoria_53.png",
-      "bundleName": "thumbnail/common_event/heart",
-      "sha256": "5a153c58e572bc9b287de5664f056ebdd9a1b0d8dde314c60b292def55d4dd93",
-      "size": 3479,
-      "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_memoria_49-2"
     },
     {
       "path": "common_event/heart/icon_memoria_53-2.png",
       "bundleName": "thumbnail/common_event/heart",
+      "sha256": "5a153c58e572bc9b287de5664f056ebdd9a1b0d8dde314c60b292def55d4dd93",
+      "size": 3479,
+      "width": 50,
+      "height": 50,
+      "sourceName": "icon_memoria_53"
+    },
+    {
+      "path": "common_event/heart/icon_memoria_53.png",
+      "bundleName": "thumbnail/common_event/heart",
       "sha256": "27a72e459a9aaa99c00a7c1ebdd0476f82bbfb4cc3cf0e5613d0363fbed2948b",
       "size": 3429,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_memoria_53-2"
     },
     {
       "path": "common_event/heart/icon_memoria_42-2.png",
@@ -37977,20 +38161,22 @@
       "height": 50
     },
     {
-      "path": "common_event/heart/icon_memoria_36-2.png",
+      "path": "common_event/heart/icon_memoria_36.png",
       "bundleName": "thumbnail/common_event/heart",
       "sha256": "50b1bf65b07db5a5688a4a0a121c2f38129fd96e1ca85ce95e5cdfa0d70106d2",
       "size": 3355,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_memoria_36-2"
     },
     {
-      "path": "common_event/heart/icon_memoria_47-2.png",
+      "path": "common_event/heart/icon_memoria_47.png",
       "bundleName": "thumbnail/common_event/heart",
       "sha256": "2d444e15ecd13d867e19cff6338a17c98a742fb85794a5ff8f2bdb8354facfd4",
       "size": 3112,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_memoria_47-2"
     },
     {
       "path": "common_event/icon_point/icon_eventPoint_1.png",
@@ -38001,12 +38187,13 @@
       "height": 78
     },
     {
-      "path": "common_event/icon_point/icon_eventPoint_2.png",
+      "path": "common_event/icon_point/icon_eventPoint_2-2.png",
       "bundleName": "thumbnail/common_event/icon_point",
       "sha256": "6bebd0667bc8cf52602422ca45d93f68ce7127314c6da7bc6da73bc48c3cefee",
       "size": 3288,
       "width": 46,
-      "height": 46
+      "height": 46,
+      "sourceName": "icon_eventPoint_2"
     },
     {
       "path": "common_event/icon_point/icon_eventPoint_1-2.png",
@@ -38017,12 +38204,13 @@
       "height": 78
     },
     {
-      "path": "common_event/icon_point/icon_eventPoint_2-2.png",
+      "path": "common_event/icon_point/icon_eventPoint_2.png",
       "bundleName": "thumbnail/common_event/icon_point",
       "sha256": "86e32124ae708a50abe1a76f187de2400a5ee36a8128f11483d97f1bc3ff1c78",
       "size": 3242,
       "width": 46,
-      "height": 46
+      "height": 46,
+      "sourceName": "icon_eventPoint_2-2"
     },
     {
       "path": "common_material/honor_4.png",
